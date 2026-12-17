@@ -1,0 +1,13 @@
+[project]
+name = "budget-tracker"
+version = "1.0.0"
+description = "Personal budget tracker with Streamlit UI (Programming Lab Python project)"
+requires-python = ">=3.10"
+dependencies = ["streamlit>=1.30"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

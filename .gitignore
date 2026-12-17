@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PyCharm settings
+.idea/
+
+# Test / coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Personal data and local backups
+data.json
+_backup_original/
