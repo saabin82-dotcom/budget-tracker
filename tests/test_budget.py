@@ -1,4 +1,3 @@
-"""Unit tests for the Budget class."""
 
 import pytest
 
@@ -18,12 +17,10 @@ def test_not_exceeded_when_exactly_at_limit():
 def test_exceeded_when_over_limit():
     assert Budget("Food", 100).is_exceeded(100.01) is True
 
-
 @pytest.mark.parametrize("bad_limit", [0, -50])
 def test_limit_must_be_positive(bad_limit):
     with pytest.raises(InvalidAmountError):
         Budget("Food", bad_limit)
-
 
 def test_limit_setter_validates_later_changes():
     b = Budget("Food", 100)
